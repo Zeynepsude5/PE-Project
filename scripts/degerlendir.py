@@ -1,6 +1,7 @@
 """Prompt sürümlerini test sorularında çalıştırır, puanlar ve sonucu kaydeder.
 
 Çalıştırma: python -m scripts.degerlendir gelistirme [v1 v2 v3 v4]
+Gruplar: gelistirme, ek_gelistirme (V4'ü zorlayan 10 soru) ve son_test.
 Son test grubu (son_test), prompt'lar kesinleştikten sonra bir kez çalıştırılır.
 
 Puanlama kodla yapılır:
@@ -84,7 +85,8 @@ def _oran(kayitlar, alan, tur=None):
 
 
 def main(grup, surumler):
-    sorular = [s for s in _oku("test_sorulari.json") if s["grup"] == grup]
+    sorular = [s for s in _oku("test_sorulari.json") + _oku("ek_gelistirme_sorulari.json")
+               if s["grup"] == grup]
     incelemeler = _oku("elle_inceleme.json")
     isler = [(surum, soru) for surum in surumler for soru in sorular]
     with ThreadPoolExecutor(8) as havuz:

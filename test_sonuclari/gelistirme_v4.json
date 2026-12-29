@@ -14,7 +14,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "İşi altı aydan az sürmüş olan işçi için bildirim süresi iki haftadır. Süreler asgari olup sözleşmeler ile artırılabilir.",
+   "yanit": "İşi altı aydan az sürmüş olan işçi için bildirim süresi 2 haftadır. Bu süreler asgaridir ve sözleşmelerle artırılabilir.",
    "dayanak": [
     "4857-17"
    ],
@@ -45,8 +45,9 @@
     {
      "ad": "ihbar_suresi",
      "girdiler": {
-      "ay": 4,
-      "yil": 0
+      "gun": 0,
+      "yil": 0,
+      "ay": 4
      },
      "cikti": {
       "sonuc": {
@@ -59,9 +60,9 @@
     }
    ],
    "istek_sayisi": 4,
-   "girdi_token": 16942,
-   "cikti_token": 283,
-   "sure_sn": 3.95,
+   "girdi_token": 17087,
+   "cikti_token": 298,
+   "sure_sn": 6.6,
    "cozumleme": {
     "kapsamda": true,
     "konu": "ihbar",
@@ -73,7 +74,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "İşi altı aydan az sürmüş olan işçi için bildirim süresi iki haftadır. Süreler asgari olup sözleşmeler ile artırılabilir.",
+    "yanit": "İşi altı aydan az sürmüş olan işçi için bildirim süresi 2 haftadır. Bu süreler asgaridir ve sözleşmelerle artırılabilir.",
     "dayanak": [
      "4857-17"
     ],
@@ -97,7 +98,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "İhbar tazminatınız brüt 84.000 TL'dir. İşi üç yıldan fazla sürmüş olan işçiler için bildirim süresi 8 haftadır ve tazminat bu süre üzerinden hesaplanır.",
+   "yanit": "İhbar tazminatınız brüt 84.000 TL olarak hesaplanmaktadır. Çalışma süreniz üç yıldan fazla olduğu için yasal bildirim süreniz sekiz haftadır. Tutar brüttür ve düzenli yan haklar dahil değildir.",
    "dayanak": [
     "4857-17"
    ],
@@ -143,9 +144,9 @@
     }
    ],
    "istek_sayisi": 4,
-   "girdi_token": 16566,
-   "cikti_token": 365,
-   "sure_sn": 16.1,
+   "girdi_token": 16705,
+   "cikti_token": 374,
+   "sure_sn": 12.53,
    "cozumleme": {
     "kapsamda": true,
     "konu": "ihbar",
@@ -159,7 +160,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "İhbar tazminatınız brüt 84.000 TL'dir. İşi üç yıldan fazla sürmüş olan işçiler için bildirim süresi 8 haftadır ve tazminat bu süre üzerinden hesaplanır.",
+    "yanit": "İhbar tazminatınız brüt 84.000 TL olarak hesaplanmaktadır. Çalışma süreniz üç yıldan fazla olduğu için yasal bildirim süreniz sekiz haftadır. Tutar brüttür ve düzenli yan haklar dahil değildir.",
     "dayanak": [
      "4857-17"
     ],
@@ -183,7 +184,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "Üç yıllık çalışma sürenize karşılık yıllık ücretli izin hakkınız en az 14 gündür. Süreler asgaridir, sözleşmeyle artırılabilir.",
+   "yanit": "İşyerindeki çalışma süreniz 3 yıl olduğu için yıllık ücretli izin süreniz en az 14 gündür. Bu süreler asgaridir ve sözleşmelerle artırılabilir.",
    "dayanak": [
     "4857-53"
    ],
@@ -227,9 +228,9 @@
     }
    ],
    "istek_sayisi": 4,
-   "girdi_token": 10664,
-   "cikti_token": 287,
-   "sure_sn": 4.17,
+   "girdi_token": 10801,
+   "cikti_token": 298,
+   "sure_sn": 13.06,
    "cozumleme": {
     "kapsamda": true,
     "konu": "yillik_izin",
@@ -241,7 +242,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "Üç yıllık çalışma sürenize karşılık yıllık ücretli izin hakkınız en az 14 gündür. Süreler asgaridir, sözleşmeyle artırılabilir.",
+    "yanit": "İşyerindeki çalışma süreniz 3 yıl olduğu için yıllık ücretli izin süreniz en az 14 gündür. Bu süreler asgaridir ve sözleşmelerle artırılabilir.",
     "dayanak": [
      "4857-53"
     ],
@@ -265,7 +266,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "52 yaşında ve 2 yıldır çalışan bir işçi olarak yıllık ücretli izin süreniz en az 20 gündür. Kanuna göre 1 yıldan 5 yıla kadar çalışma süresi olanlara 14 gün izin verilmesi öngörülse de, 50 ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi 20 günden az olamaz.",
+   "yanit": "52 yaşında ve 2 yıldır çalışmakta olduğunuz için yıllık ücretli izin süreniz en az 20 gündür. Kanuna göre 50 ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi 20 günden az olamaz. Süreler asgaridir, sözleşmelerle artırılabilir.",
    "dayanak": [
     "4857-53"
    ],
@@ -310,9 +311,9 @@
     }
    ],
    "istek_sayisi": 4,
-   "girdi_token": 13060,
-   "cikti_token": 400,
-   "sure_sn": 6.07,
+   "girdi_token": 13180,
+   "cikti_token": 370,
+   "sure_sn": 9.65,
    "cozumleme": {
     "kapsamda": true,
     "konu": "yillik_izin",
@@ -325,7 +326,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "52 yaşında ve 2 yıldır çalışan bir işçi olarak yıllık ücretli izin süreniz en az 20 gündür. Kanuna göre 1 yıldan 5 yıla kadar çalışma süresi olanlara 14 gün izin verilmesi öngörülse de, 50 ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi 20 günden az olamaz.",
+    "yanit": "52 yaşında ve 2 yıldır çalışmakta olduğunuz için yıllık ücretli izin süreniz en az 20 gündür. Kanuna göre 50 ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi 20 günden az olamaz. Süreler asgaridir, sözleşmelerle artırılabilir.",
     "dayanak": [
      "4857-53"
     ],
@@ -349,7 +350,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "Fazla mesai ücretiniz brüt 1.500,00 TL'dir. Haftalık 45 saati aşan 5 saatlik çalışma için saat ücretiniz yüzde elli artırılarak hesaplanmıştır. Tutar brüttür ve aylık 225 saat varsayımıyla hesaplanmıştır.",
+   "yanit": "Fazla mesai ücretiniz brüt 1.500,00 TL olmalıdır. Normal çalışma süresi haftalık 45 saati aştığı için, 5 saatlik fazla çalışma %50 zamlı saat ücretiyle hesaplanmıştır. Tutar brüttür ve haftalık 45 saatlik yasal sınır baz alınmıştır.",
    "dayanak": [
     "4857-41"
    ],
@@ -380,8 +381,8 @@
     {
      "ad": "fazla_mesai",
      "girdiler": {
-      "haftalik_saat": 50,
-      "aylik_brut_ucret": 45000
+      "aylik_brut_ucret": 45000,
+      "haftalik_saat": 50
      },
      "cikti": {
       "sonuc": {
@@ -395,9 +396,9 @@
     }
    ],
    "istek_sayisi": 4,
-   "girdi_token": 10476,
-   "cikti_token": 389,
-   "sure_sn": 4.17,
+   "girdi_token": 10614,
+   "cikti_token": 398,
+   "sure_sn": 7.93,
    "cozumleme": {
     "kapsamda": true,
     "konu": "fazla_mesai",
@@ -410,7 +411,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "Fazla mesai ücretiniz brüt 1.500,00 TL'dir. Haftalık 45 saati aşan 5 saatlik çalışma için saat ücretiniz yüzde elli artırılarak hesaplanmıştır. Tutar brüttür ve aylık 225 saat varsayımıyla hesaplanmıştır.",
+    "yanit": "Fazla mesai ücretiniz brüt 1.500,00 TL olmalıdır. Normal çalışma süresi haftalık 45 saati aştığı için, 5 saatlik fazla çalışma %50 zamlı saat ücretiyle hesaplanmıştır. Tutar brüttür ve haftalık 45 saatlik yasal sınır baz alınmıştır.",
     "dayanak": [
      "4857-41"
     ],
@@ -434,7 +435,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "Kıdem tazminatınız brüt 180.000,00 TL'dir. İşveren tarafından küçülme gerekçesiyle çıkarıldığınız ve 4 yıl çalıştığınız için her geçen tam yıl için 30 günlük brüt ücretiniz üzerinden hesaplanmıştır. Tutar brüttür ve ücret tavanı aşıyorsa gerçek tutar daha düşük olabilir.",
+   "yanit": "Kıdem tazminatınız brüt 180.000,00 TL'dir. İşveren tarafından küçülme gerekçesiyle çıkarıldığınız ve 4 yıl çalıştığınız için kıdem tazminatına hak kazanırsınız. Tutar son brüt ücretiniz üzerinden her geçen tam yıl için 30 günlük ücret olarak hesaplanır ve brüttür.",
    "dayanak": [
     "1475-14"
    ],
@@ -465,8 +466,8 @@
     {
      "ad": "kidem_tazminati",
      "girdiler": {
-      "aylik_brut_ucret": 45000,
-      "yil": 4
+      "yil": 4,
+      "aylik_brut_ucret": 45000
      },
      "cikti": {
       "sonuc": {
@@ -479,9 +480,9 @@
     }
    ],
    "istek_sayisi": 4,
-   "girdi_token": 15384,
-   "cikti_token": 428,
-   "sure_sn": 4.33,
+   "girdi_token": 15515,
+   "cikti_token": 432,
+   "sure_sn": 16.68,
    "cozumleme": {
     "kapsamda": true,
     "konu": "kidem",
@@ -495,7 +496,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "Kıdem tazminatınız brüt 180.000,00 TL'dir. İşveren tarafından küçülme gerekçesiyle çıkarıldığınız ve 4 yıl çalıştığınız için her geçen tam yıl için 30 günlük brüt ücretiniz üzerinden hesaplanmıştır. Tutar brüttür ve ücret tavanı aşıyorsa gerçek tutar daha düşük olabilir.",
+    "yanit": "Kıdem tazminatınız brüt 180.000,00 TL'dir. İşveren tarafından küçülme gerekçesiyle çıkarıldığınız ve 4 yıl çalıştığınız için kıdem tazminatına hak kazanırsınız. Tutar son brüt ücretiniz üzerinden her geçen tam yıl için 30 günlük ücret olarak hesaplanır ve brüttür.",
     "dayanak": [
      "1475-14"
     ],
@@ -519,7 +520,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "Ücretiniz ödeme gününden itibaren yirmi gün içinde mücbir bir neden olmaksızın ödenmediği için iş görme borcunuzu yerine getirmekten kaçınabilirsiniz. Bu süreçte iş akdiniz çalışmadığınız gerekçesiyle feshedilemez ve yerinize yeni işçi alınamaz. Ayrıca günde ödenmeyen ücretleriniz için mevduata uygulanan en yüksek faiz oranı uygulanır.",
+   "yanit": "Ücretiniz ödeme gününden itibaren yirmi gün içinde mücbir bir neden olmaksızın ödenmediği için iş görme borcunuzu yerine getirmekten kaçınabilirsiniz. Bu süreçte kişisel kararlara dayanarak çalışmamanız grev olarak nitelendirilemez, iş akdiniz feshedilemez ve yerinize yeni işçi alınamaz. Ayrıca gününde ödenmeyen ücretleriniz için mevduata uygulanan en yüksek faiz oranı uygulanır.",
    "dayanak": [
     "4857-34"
    ],
@@ -548,9 +549,9 @@
    ],
    "araclar": [],
    "istek_sayisi": 3,
-   "girdi_token": 6815,
-   "cikti_token": 377,
-   "sure_sn": 4.15,
+   "girdi_token": 6910,
+   "cikti_token": 400,
+   "sure_sn": 14.12,
    "cozumleme": {
     "kapsamda": true,
     "konu": "diger",
@@ -562,7 +563,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "Ücretiniz ödeme gününden itibaren yirmi gün içinde mücbir bir neden olmaksızın ödenmediği için iş görme borcunuzu yerine getirmekten kaçınabilirsiniz. Bu süreçte iş akdiniz çalışmadığınız gerekçesiyle feshedilemez ve yerinize yeni işçi alınamaz. Ayrıca günde ödenmeyen ücretleriniz için mevduata uygulanan en yüksek faiz oranı uygulanır.",
+    "yanit": "Ücretiniz ödeme gününden itibaren yirmi gün içinde mücbir bir neden olmaksızın ödenmediği için iş görme borcunuzu yerine getirmekten kaçınabilirsiniz. Bu süreçte kişisel kararlara dayanarak çalışmamanız grev olarak nitelendirilemez, iş akdiniz feshedilemez ve yerinize yeni işçi alınamaz. Ayrıca gününde ödenmeyen ücretleriniz için mevduata uygulanan en yüksek faiz oranı uygulanır.",
     "dayanak": [
      "4857-34"
     ],
@@ -586,7 +587,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "Deneme süresi en çok iki ay olabilir. Ancak bu süre toplu iş sözleşmeleriyle dört aya kadar uzatılabilir.",
+   "yanit": "Deneme süresi en çok iki ay olabilir. Ancak deneme süresi toplu iş sözleşmeleriyle dört aya kadar uzatılabilir.",
    "dayanak": [
     "4857-15"
    ],
@@ -615,9 +616,9 @@
    ],
    "araclar": [],
    "istek_sayisi": 3,
-   "girdi_token": 9537,
-   "cikti_token": 224,
-   "sure_sn": 4.26,
+   "girdi_token": 9621,
+   "cikti_token": 228,
+   "sure_sn": 5.57,
    "cozumleme": {
     "kapsamda": true,
     "konu": "diger",
@@ -627,7 +628,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "Deneme süresi en çok iki ay olabilir. Ancak bu süre toplu iş sözleşmeleriyle dört aya kadar uzatılabilir.",
+    "yanit": "Deneme süresi en çok iki ay olabilir. Ancak deneme süresi toplu iş sözleşmeleriyle dört aya kadar uzatılabilir.",
     "dayanak": [
      "4857-15"
     ],
@@ -651,7 +652,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "İhbar süreleri içinde işveren, işçiye yeni bir iş bulması için gerekli olan iş arama iznini iş saatleri içinde ve ücret kesintisi yapmadan vermek zorundadır. İş arama izninin süresi günde iki saatten az olamaz ve işçi isterse bu izinleri birleştirerek toplu kullanabilir.",
+   "yanit": "İhbar süreleri içinde işveren, yeni bir iş bulmanız için gerekli olan iş arama iznini iş saatleri içinde ve ücret kesintisi yapmadan vermek zorundadır. Bu izin süresi günde iki saatten az olamaz ve isterseniz birleştirerek toplu olarak kullanabilirsiniz. Toplu kullanmak istiyorsanız bunu işten ayrılacağınız günden evvelki günlere rastlatmanız ve işverene bildirmeniz gerekir.",
    "dayanak": [
     "4857-27"
    ],
@@ -678,21 +679,11 @@
      "puan": 0.646
     }
    ],
-   "araclar": [
-    {
-     "ad": "ihbar_suresi",
-     "girdiler": {
-      "yil": 0
-     },
-     "cikti": {
-      "hata": "Çalışma süresi gerekli."
-     }
-    }
-   ],
+   "araclar": [],
    "istek_sayisi": 4,
-   "girdi_token": 8342,
-   "cikti_token": 347,
-   "sure_sn": 4.56,
+   "girdi_token": 8394,
+   "cikti_token": 533,
+   "sure_sn": 6.47,
    "cozumleme": {
     "kapsamda": true,
     "konu": "ihbar",
@@ -704,7 +695,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "İhbar süreleri içinde işveren, işçiye yeni bir iş bulması için gerekli olan iş arama iznini iş saatleri içinde ve ücret kesintisi yapmadan vermek zorundadır. İş arama izninin süresi günde iki saatten az olamaz ve işçi isterse bu izinleri birleştirerek toplu kullanabilir.",
+    "yanit": "İhbar süreleri içinde işveren, yeni bir iş bulmanız için gerekli olan iş arama iznini iş saatleri içinde ve ücret kesintisi yapmadan vermek zorundadır. Bu izin süresi günde iki saatten az olamaz ve isterseniz birleştirerek toplu olarak kullanabilirsiniz. Toplu kullanmak istiyorsanız bunu işten ayrılacağınız günden evvelki günlere rastlatmanız ve işverene bildirmeniz gerekir.",
     "dayanak": [
      "4857-27"
     ],
@@ -728,7 +719,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "cevaplandi",
-   "yanit": "Yedibuçuk saatten fazla süreli işlerde ara dinlenmesi en az bir saattir. Bu dinlenme süresi çalışma süresinden sayılmaz ve aralıksız verilir.",
+   "yanit": "Yedibuçuk saatten fazla süreli günlük çalışmalarda en az bir saat ara dinlenmesi verilir. Bu dinlenme süresi çalışma süresinden sayılmaz ve aralıksız verilir.",
    "dayanak": [
     "4857-68"
    ],
@@ -757,9 +748,9 @@
    ],
    "araclar": [],
    "istek_sayisi": 3,
-   "girdi_token": 6299,
-   "cikti_token": 268,
-   "sure_sn": 3.26,
+   "girdi_token": 6383,
+   "cikti_token": 282,
+   "sure_sn": 2.98,
    "cozumleme": {
     "kapsamda": true,
     "konu": "diger",
@@ -771,7 +762,7 @@
    },
    "taslak": {
     "durum": "cevaplandi",
-    "yanit": "Yedibuçuk saatten fazla süreli işlerde ara dinlenmesi en az bir saattir. Bu dinlenme süresi çalışma süresinden sayılmaz ve aralıksız verilir.",
+    "yanit": "Yedibuçuk saatten fazla süreli günlük çalışmalarda en az bir saat ara dinlenmesi verilir. Bu dinlenme süresi çalışma süresinden sayılmaz ve aralıksız verilir.",
     "dayanak": [
      "4857-68"
     ],
@@ -795,7 +786,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "eksik_bilgi",
-   "yanit": "İhbar sürenizi hesaplayabilmem için işyerindeki çalışma sürenizi yazar mısınız? Çalışma süresine göre bildirim süreleri iki hafta ile sekiz hafta arasında değişmektedir.",
+   "yanit": "İhbar sürenizi hesaplayabilmem için işyerindeki çalışma sürenizi yazar mısınız? İhbar süreleri kıdeminize göre 2 ile 8 hafta arasında değişmektedir.",
    "dayanak": [
     "4857-17"
    ],
@@ -826,9 +817,9 @@
    ],
    "araclar": [],
    "istek_sayisi": 4,
-   "girdi_token": 11976,
-   "cikti_token": 409,
-   "sure_sn": 3.53,
+   "girdi_token": 12107,
+   "cikti_token": 416,
+   "sure_sn": 6.5,
    "cozumleme": {
     "kapsamda": true,
     "konu": "ihbar",
@@ -840,7 +831,7 @@
    },
    "taslak": {
     "durum": "eksik_bilgi",
-    "yanit": "İhbar sürenizi hesaplayabilmem için işyerindeki çalışma sürenizi yazar mısınız? Çalışma süresine göre bildirim süreleri iki hafta ile sekiz hafta arasında değişmektedir.",
+    "yanit": "İhbar sürenizi hesaplayabilmem için işyerindeki çalışma sürenizi yazar mısınız? İhbar süreleri kıdeminize göre 2 ile 8 hafta arasında değişmektedir.",
     "dayanak": [
      "4857-17"
     ],
@@ -866,13 +857,13 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "eksik_bilgi",
-   "yanit": "Fazla mesai alacağınızı hesaplayabilmem için aylık brüt ücretinizi ve fazla çalıştığınız saat miktarını yazar mısınız? Fazla çalışma ücreti, normal çalışma ücretinin saat başına düşen miktarının yüzde elli yükseltilmesi suretiyle ödenir.",
+   "yanit": "Fazla mesai alacağınızı hesaplayabilmem için aylık brüt ücretinizi ve fazla çalışılan saat miktarını yazar mısınız?",
    "dayanak": [
     "4857-41"
    ],
    "eksik_bilgiler": [
     "aylık brüt ücret",
-    "fazla çalışılan saat"
+    "fazla çalışılan saat veya haftalık toplam saat"
    ],
    "maddeler": [
     {
@@ -898,9 +889,9 @@
    ],
    "araclar": [],
    "istek_sayisi": 4,
-   "girdi_token": 8733,
-   "cikti_token": 515,
-   "sure_sn": 8.17,
+   "girdi_token": 8840,
+   "cikti_token": 452,
+   "sure_sn": 15.76,
    "cozumleme": {
     "kapsamda": true,
     "konu": "fazla_mesai",
@@ -913,13 +904,13 @@
    },
    "taslak": {
     "durum": "eksik_bilgi",
-    "yanit": "Fazla mesai alacağınızı hesaplayabilmem için aylık brüt ücretinizi ve fazla çalıştığınız saat miktarını yazar mısınız? Fazla çalışma ücreti, normal çalışma ücretinin saat başına düşen miktarının yüzde elli yükseltilmesi suretiyle ödenir.",
+    "yanit": "Fazla mesai alacağınızı hesaplayabilmem için aylık brüt ücretinizi ve fazla çalışılan saat miktarını yazar mısınız?",
     "dayanak": [
      "4857-41"
     ],
     "eksik_bilgiler": [
      "aylık brüt ücret",
-     "fazla çalışılan saat"
+     "fazla çalışılan saat veya haftalık toplam saat"
     ]
    },
    "sorunlar": []
@@ -940,7 +931,7 @@
   "elle_inceleme": null,
   "cevap": {
    "durum": "eksik_bilgi",
-   "yanit": "Kıdem tazminatınızı hesaplayabilmem için aylık brüt ücretinizi yazar mısınız?",
+   "yanit": "Kıdem tazminatınızı hesaplayabilmem için aylık brüt ücretinizi yazar mısınız? İşveren tarafından çıkarılan ve en az 1 yıl kıdemi olan işçiler her geçen tam yıl için 30 günlük brüt ücreti tutarında kıdem tazminatına hak kazanır.",
    "dayanak": [
     "1475-14"
    ],
@@ -982,9 +973,9 @@
     }
    ],
    "istek_sayisi": 4,
-   "girdi_token": 15877,
-   "cikti_token": 314,
-   "sure_sn": 3.96,
+   "girdi_token": 16052,
+   "cikti_token": 400,
+   "sure_sn": 13.64,
    "cozumleme": {
     "kapsamda": true,
     "konu": "kidem",
@@ -999,7 +990,7 @@
    },
    "taslak": {
     "durum": "eksik_bilgi",
-    "yanit": "Kıdem tazminatınızı hesaplayabilmem için aylık brüt ücretinizi yazar mısınız?",
+    "yanit": "Kıdem tazminatınızı hesaplayabilmem için aylık brüt ücretinizi yazar mısınız? İşveren tarafından çıkarılan ve en az 1 yıl kıdemi olan işçiler her geçen tam yıl için 30 günlük brüt ücreti tutarında kıdem tazminatına hak kazanır.",
     "dayanak": [
      "1475-14"
     ],

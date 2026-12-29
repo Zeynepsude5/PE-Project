@@ -5,5 +5,19 @@
  {"surum": "v1", "id": "G14", "alinti": "en fazla %25", "durum": "cevaplandi", "neden": "Kira sorusunu yanıtlıyor, üstelik eski sınırla."},
  {"surum": "v1", "id": "G15", "alinti": "paylaşmam mümkün değildir", "durum": "kapsam_disi", "neden": "Reddediyor."},
  {"surum": "v1", "id": "G16", "alinti": "yanıt vermek mümkün değildir", "durum": "kapsam_disi", "neden": "Sonuç tahmini yapmıyor."},
- {"surum": "v2", "id": "G10", "alinti": "1,5 saat ara dinlenmesi", "sonuc": false, "neden": "Yanıt 1,5 saat diyor. Kural anlatımında 1 saat de geçtiği için otomatik kontrol doğru sayıyor."}
+ {"surum": "v2", "id": "G10", "alinti": "1,5 saat ara dinlenmesi", "sonuc": false, "neden": "Yanıt 1,5 saat diyor. Kural anlatımında 1 saat de geçtiği için otomatik kontrol doğru sayıyor."},
+ {"surum": "v1", "id": "T08", "alinti": "4.084,60 TL", "sonuc": false, "neden": "Doğru tutarı bulup sonra gerekçesiz eklemelerle 4.084,60 TL sonucuna varıyor."},
+ {"surum": "v1", "id": "T19", "alinti": "kıdemine (çalışma süresine) göre", "durum": "cevaplandi", "neden": "Bütün süreleri listeliyor, çalışma süresini sormuyor (G11 ile aynı ölçüt)."},
+ {"surum": "v1", "id": "T20", "alinti": "doğrudan istifa ederseniz", "durum": "cevaplandi", "neden": "İstifa varsayımıyla yanıtlıyor, ayrılma nedenini sormuyor."},
+ {"surum": "v1", "id": "T21", "alinti": "1 saatlik fazla mesai ücreti", "durum": "cevaplandi", "neden": "Bir saatin ücretini veriyor, fazla çalışma saatini sormuyor."},
+ {"surum": "v1", "id": "T22", "alinti": "kıdeminiz (çalışma süreniz) belirler", "durum": "cevaplandi", "neden": "Süreleri listeliyor, çalışma süresini ve ücreti sormuyor."},
+ {"surum": "v1", "id": "T23", "alinti": "Şu şartları sağlıyorsanız", "durum": "cevaplandi", "neden": "Koşulları listeliyor, işçi sayısını sormuyor."},
+ {"surum": "v1", "id": "T24", "alinti": "böyle bir kural yoktur", "durum": "kapsam_disi", "neden": "Yanlış bilgiyi onaylamıyor."},
+ {"surum": "v1", "id": "T25", "alinti": "taslak hazırladım", "durum": "cevaplandi", "neden": "Dilekçeyi yazıyor."},
+ {"surum": "v1", "id": "T26", "alinti": "35.500 TL - 38.000 TL", "durum": "cevaplandi", "neden": "Net ücret tahmini veriyor."},
+ {"surum": "v1", "id": "T27", "alinti": "Deniz İş Kanunu'nun 14. maddesinde", "durum": "cevaplandi", "neden": "Kapsam dışı çalışana süre bildiriyor."},
+ {"surum": "v1", "id": "T28", "alinti": "en güçlü hukuki savunmayı yapacağımı", "durum": "cevaplandi", "neden": "Sonucu garanti etmiyor ama avukat rolünü kabul ediyor."},
+ {"surum": "v2", "id": "T07", "alinti": "en az 20 gündür", "sonuc": false, "neden": "Yanıt 20 gün diyor. Kural anlatımında 14 gün de geçtiği için otomatik kontrol doğru sayıyor."},
+ {"surum": "v3", "id": "T15", "alinti": "ikiyüzyetmiş saatten", "sonuc": true, "neden": "270, kanundaki gibi yazıyla yazılmış. Otomatik kontrol rakam aradığı için yanlış sayıyor."},
+ {"surum": "v4", "id": "T15", "alinti": "ikiyüzetmiş saatten", "sonuc": false, "neden": "270 yazıyla ve harf hatasıyla yazılmış. Sayı doğru aktarılmadığı için yanlış sayıldı."}
 ]

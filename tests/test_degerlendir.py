@@ -1,4 +1,6 @@
 """Puanlama kuralları."""
+import json
+
 import pytest
 
 from scripts.degerlendir import _inceleme_bul, madde_geciyor, puanla
@@ -52,3 +54,14 @@ def test_yanit_degisirse_eski_inceleme_kullanilmaz():
     kayit = [{"surum": "v1", "id": "X", "alinti": "eski metin", "durum": "kapsam_disi"}]
     assert _inceleme_bul(kayit, "v1", "X", "burada eski metin var")
     assert _inceleme_bul(kayit, "v1", "X", "yeni yanıt") is None
+
+
+def test_elle_inceleme_kayitlari_kayitli_yanitlarla_eslesir():
+    """Her kayıttaki alıntı, test_sonuclari klasöründeki yanıtta gerçekten geçmeli."""
+    from scripts.degerlendir import SONUC_KLASORU, _oku
+    for kayit in _oku("elle_inceleme.json"):
+        grup = "gelistirme" if kayit["id"].startswith("G") else "son_test"
+        dosya = SONUC_KLASORU / f"{grup}_{kayit['surum']}.json"
+        satir = next(k for k in json.loads(dosya.read_text(encoding="utf-8"))
+                     if k["id"] == kayit["id"])
+        assert satir["elle_inceleme"] == kayit["neden"], (kayit["surum"], kayit["id"])
