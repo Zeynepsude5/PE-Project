@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İşçi Hakları Asistanı</title>
+<link rel="stylesheet" href="/static/stil.css">
+</head>
+<body>
+<header>
+  <div class="sayfa">
+    <h1>İşçi Hakları Asistanı</h1>
+    <p>Durumunuzu yazın; ilgili kanun maddesini bulalım, hesabı yapalım.</p>
+    <form id="form">
+      <label for="soru">Sorunuz</label>
+      <textarea id="soru" rows="3" minlength="3" maxlength="1000" required
+        placeholder="Örneğin: 4 yıldır çalışıyorum, bugün haber vermeden işten çıkardılar. Brüt 45.000 TL alıyorum, ihbar tazminatım ne kadar?"></textarea>
+      <p class="ipucu">Ad, TC kimlik numarası veya şirket adı gibi kişisel bilgiler yazmayın.</p>
+      <div class="satir">
+        <button id="gonder" type="submit">Sor</button>
+        <label class="surum" for="surum">Prompt sürümü
+          <select id="surum">
+            <option value="v4">V4: araçlar ve zincir</option>
+            <option value="v3">V3: RAG</option>
+            <option value="v2">V2: rol, few-shot, JSON</option>
+            <option value="v1">V1: zero-shot</option>
+          </select>
+        </label>
+      </div>
+    </form>
+  </div>
+</header>
+
+<main class="sayfa">
+  <section id="ornekler">
+    <h2>Örnek sorular</h2>
+    <div class="ornekler">
+      <button type="button">52 yaşındayım, 2 yıldır çalışıyorum. Yıllık iznim kaç gün?</button>
+      <button type="button">Brüt maaşım 45.000 TL. Bu hafta 50 saat çalıştım, fazla mesai ücretim ne olmalı?</button>
+      <button type="button">Maaşım 25 gündür yatmadı, çalışmayı bırakabilir miyim?</button>
+      <button type="button">5 yıl çalıştım ve çıkarıldım, kıdem tazminatım kaç lira?</button>
+    </div>
+  </section>
+
+  <p id="bekleme" role="status" hidden></p>
+  <p id="hata" role="alert" hidden></p>
+
+  <article id="sonuc" tabindex="-1" hidden>
+    <p id="durum"></p>
+    <p id="yanit"></p>
+
+    <form id="eksik" hidden>
+      <h2>Eksik bilgileri tamamlayın</h2>
+      <div id="eksik-alanlar"></div>
+      <button type="submit">Bilgileri ekleyip yeniden sor</button>
+    </form>
+
+    <section id="hesap" hidden>
+      <h2>Hesap</h2>
+      <div id="hesap-kartlari"></div>
+    </section>
+
+    <section id="dayanak" hidden>
+      <h2>Dayanak</h2>
+      <div id="dayanak-listesi"></div>
+    </section>
+
+    <details id="adimlar">
+      <summary>Bu yanıt nasıl üretildi?</summary>
+      <ol id="adim-listesi"></ol>
+      <p id="olcum"></p>
+    </details>
+  </article>
+</main>
+
+<footer class="sayfa">
+  <p><strong>Bu uygulama hukuki tavsiye vermez.</strong> Yanıtlar yapay zekâ ile üretilen ön bilgidir ve hatalı olabilir. Karar vermeden önce bir avukata, sendikanıza veya Alo 170 hattına danışın.</p>
+  <p>Kapsam: özel sektörde 4857 sayılı İş Kanunu'na tabi çalışanlar. Kanun metni mevzuat.gov.tr'den alındı, 29.12.2026 tarihinde kontrol edildi.</p>
+</footer>
+<script src="/static/uygulama.js"></script>
+</body>
+</html>
