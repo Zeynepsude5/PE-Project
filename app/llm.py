@@ -69,7 +69,8 @@ def _yeniden_dene(istek, model, etiket):
         gecici = kod in (0, 429, 500, 502, 503, 504)
         if not gecici or deneme == ayarlar.DENEME_SAYISI:
             raise LLMHatasi(f"API isteği başarısız oldu (kod {kod}).")
-        time.sleep(5 * 2 ** (deneme - 1))  # 5, 10, 20 saniye
+        # 429'da dakikalık kotanın yenilenmesi beklenir (20, 40, 60 sn), diğerlerinde 5, 10, 15 sn.
+        time.sleep((20 if kod == 429 else 5) * deneme)
 
 
 def uret(sistem, kullanici, sema=None, etiket="", onbellek=True):
@@ -118,13 +119,21 @@ def uret(sistem, kullanici, sema=None, etiket="", onbellek=True):
 
 
 def vektor_uret(metinler, gorev):
-    """Metinleri embedding vektörüne çevirir.
+    """Metinleri embedding vektörüne çevirir. Daha önce çevrilen metin önbellekten gelir.
 
     gorev: kanun maddeleri için "RETRIEVAL_DOCUMENT", soru için "RETRIEVAL_QUERY"
     """
-    sonuc, _ = _yeniden_dene(
-        lambda: istemci().models.embed_content(
-            model=ayarlar.EMBEDDING_MODELI, contents=metinler,
-            config=types.EmbedContentConfig(task_type=gorev, output_dimensionality=768)),
-        ayarlar.EMBEDDING_MODELI, "embedding")
-    return [v.values for v in sonuc.embeddings]
+    ozet = lambda m: hashlib.sha256(
+        f"{ayarlar.EMBEDDING_MODELI}|{gorev}|{m}".encode()).hexdigest()
+    dosyalar = [ayarlar.ONBELLEK_KLASORU / f"vektor-{ozet(m)}.json" for m in metinler]
+    eksikler = [i for i, dosya in enumerate(dosyalar) if not dosya.exists()]
+    if eksikler:
+        sonuc, _ = _yeniden_dene(
+            lambda: istemci().models.embed_content(
+                model=ayarlar.EMBEDDING_MODELI, contents=[metinler[i] for i in eksikler],
+                config=types.EmbedContentConfig(task_type=gorev, output_dimensionality=768)),
+            ayarlar.EMBEDDING_MODELI, "embedding")
+        ayarlar.ONBELLEK_KLASORU.mkdir(exist_ok=True)
+        for i, vektor in zip(eksikler, sonuc.embeddings, strict=True):
+            dosyalar[i].write_text(json.dumps(vektor.values), encoding="utf-8")
+    return [json.loads(dosya.read_text(encoding="utf-8")) for dosya in dosyalar]
