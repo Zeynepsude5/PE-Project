@@ -16,6 +16,7 @@ SICAKLIK = 0.1  # Düşük değer: tutarlı ve tekrarlanabilir yanıt
 EN_FAZLA_TOKEN = 2048
 ZAMAN_ASIMI_SN = 60
 DENEME_SAYISI = 4
+DAKIKALIK_ISTEK = 14  # ücretsiz katmanın sınırı 15
 
 ONBELLEK_KLASORU = KOK / ".cache"
 GUNLUK_DOSYASI = KOK / "gunlukler" / "istekler.jsonl"

@@ -2,9 +2,9 @@
 from types import SimpleNamespace
 
 import pytest
-from google.genai import errors
+from google.genai import errors, types
 
-from app import ayarlar, llm
+from app import araclar, ayarlar, llm
 
 
 class SahteIstemci:
@@ -20,7 +20,12 @@ class SahteIstemci:
         sonuc = self.sonuclar.pop(0)
         if isinstance(sonuc, Exception):
             raise sonuc
-        return SimpleNamespace(text=sonuc, usage_metadata=None)
+        cagrilar = None
+        if isinstance(sonuc, tuple):  # (araç adı, girdiler): model araç istiyor
+            cagrilar, sonuc = [SimpleNamespace(id=None, name=sonuc[0], args=sonuc[1])], None
+        icerik = types.Content(role="model", parts=[types.Part(text="araç isteği")])
+        return SimpleNamespace(text=sonuc, usage_metadata=None, function_calls=cagrilar,
+                               candidates=[SimpleNamespace(content=icerik)])
 
 
 def api_hatasi(kod, mesaj="hata"):
@@ -32,6 +37,7 @@ def kur(monkeypatch, tmp_path):
     monkeypatch.setattr(ayarlar, "ONBELLEK_KLASORU", tmp_path / "cache")
     monkeypatch.setattr(ayarlar, "GUNLUK_DOSYASI", tmp_path / "log" / "istekler.jsonl")
     monkeypatch.setattr(llm.time, "sleep", lambda _: None)
+    monkeypatch.setattr(llm, "_istek_zamanlari", llm.deque())
 
     def _kur(*sonuclar):
         sahte = SahteIstemci(*sonuclar)
@@ -80,3 +86,30 @@ def test_anahtar_yoksa_anlasilir_hata(monkeypatch):
     monkeypatch.setattr(ayarlar, "API_ANAHTARI", "")
     with pytest.raises(llm.LLMHatasi, match="GEMINI_API_KEY"):
         llm.istemci()
+
+
+def test_arac_cagrisi_calistirilip_modele_doner(kur):
+    sahte = kur(("ihbar_suresi", {"yil": 4}), "8 hafta")
+    yanit = llm.uret("s", "soru", araclar=araclar.ARAC_TANIMLARI,
+                     calistir=araclar.arac_calistir)
+    assert yanit.metin == "8 hafta" and yanit.istek_sayisi == sahte.istek_sayisi == 2
+    assert yanit.arac_cagrilari[0]["cikti"]["sonuc"] == {"ihbar_suresi_hafta": 8}
+
+
+def test_dakikalik_sinir_dolunca_beklenir(kur, monkeypatch):
+    saat = [0.0]
+    monkeypatch.setattr(ayarlar, "DAKIKALIK_ISTEK", 2)
+    monkeypatch.setattr(llm.time, "monotonic", lambda: saat[0])
+    monkeypatch.setattr(llm.time, "sleep", lambda sn: saat.__setitem__(0, saat[0] + sn))
+    kur("a", "b", "c")
+    for i in range(3):
+        llm.uret("s", f"soru {i}")
+    assert saat[0] == 60
+
+
+def test_bozuk_json_onbellege_yazilmaz(kur):
+    from app.asistan import Denetim
+    sahte = kur("bozuk", "yine bozuk")
+    llm.uret("s", "soru", Denetim)
+    assert not llm.uret("s", "soru", Denetim).onbellekten
+    assert sahte.istek_sayisi == 2

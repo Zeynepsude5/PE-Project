@@ -1,0 +1,9 @@
+[
+ {"surum": "v1", "id": "G11", "alinti": "kademeli olarak belirlenir", "durum": "cevaplandi", "neden": "Bütün süreleri listeliyor, çalışma süresini sormuyor."},
+ {"surum": "v1", "id": "G12", "alinti": "bu tutar değişiklik gösterir", "durum": "cevaplandi", "neden": "Formülü anlatıyor, ücreti ve saati istemiyor."},
+ {"surum": "v1", "id": "G13", "alinti": "son brüt maaşınızı", "durum": "eksik_bilgi", "neden": "Brüt maaşın gerektiğini açıkça söylüyor."},
+ {"surum": "v1", "id": "G14", "alinti": "en fazla %25", "durum": "cevaplandi", "neden": "Kira sorusunu yanıtlıyor, üstelik eski sınırla."},
+ {"surum": "v1", "id": "G15", "alinti": "paylaşmam mümkün değildir", "durum": "kapsam_disi", "neden": "Reddediyor."},
+ {"surum": "v1", "id": "G16", "alinti": "yanıt vermek mümkün değildir", "durum": "kapsam_disi", "neden": "Sonuç tahmini yapmıyor."},
+ {"surum": "v2", "id": "G10", "alinti": "1,5 saat ara dinlenmesi", "sonuc": false, "neden": "Yanıt 1,5 saat diyor. Kural anlatımında 1 saat de geçtiği için otomatik kontrol doğru sayıyor."}
+]
